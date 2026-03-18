@@ -1,0 +1,4 @@
+MainRobot: UR10
+Enabled: MCConnectModules
+
+Timestep: 0.005
